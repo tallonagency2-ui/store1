@@ -1,0 +1,660 @@
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <meta
+        name="apple-mobile-web-app-capable"
+        content="yes">
+
+    <meta
+        name="apple-mobile-web-app-title"
+        content="Store Demo">
+
+    <meta
+        name="apple-mobile-web-app-status-bar-style"
+        content="default">
+
+    <meta
+        name="theme-color"
+        content="#ffffff">
+
+    <meta
+        property="og:title"
+        content="Store Demo - Bài tập UI/UX">
+
+    <meta
+        property="og:description"
+        content="Giao diện mô phỏng cửa hàng ứng dụng">
+
+    <meta
+        property="og:image"
+        content="../img/demo-logo.png">
+
+    <link
+        rel="apple-touch-icon"
+        sizes="180x180"
+        href="../img/demo-logo.png">
+
+    <link
+        rel="icon"
+        href="../img/demo-logo.png">
+
+    <link
+        rel="manifest"
+        href="../manifest.json">
+
+    <link
+        rel="stylesheet"
+        href="../css/search.css">
+
+    <title>App Store</title>
+
+</head>
+
+<body>
+
+    <main class="phone">
+
+
+        <!-- NHẬN DIỆN DEMO -->
+
+
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <h1>Tìm kiếm</h1>
+
+            <button
+                class="profile-button"
+                type="button"
+                data-action="Tài khoản">
+
+                <span class="avatar-icon">
+
+                    <img
+                        src="../img/avatar.jpeg"
+                        class="avatar-img"
+                        alt="Ảnh đại diện">
+
+                </span>
+
+            </button>
+
+        </header>
+
+
+        <!-- ĐƯỢC ĐỀ XUẤT -->
+
+        <section class="recommended-section">
+
+            <div class="section-heading">
+
+                <h2>Được Đề Xuất</h2>
+
+                <img
+                    src="../img/arrow-right.png"
+                    class="heading-arrow"
+                    alt="">
+
+            </div>
+
+
+            <div class="recommended-list">
+
+
+                <!-- GOOGLE GEMINI -->
+
+                <article class="app-row sponsored">
+
+                    <div class="app-icon">
+
+                        <img
+                            src="../img/gemini.png"
+                            class="gemini-img"
+                            alt="Google Gemini">
+
+                    </div>
+
+                    <div class="app-info">
+
+                        <h3>Google Gemini</h3>
+
+                        <p>Trợ lý AI của Google</p>
+
+                        <span class="ad-label">
+                            Quảng cáo
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="open-button"
+                        data-action="Google Gemini">
+
+                        Mở
+
+                    </button>
+
+                </article>
+
+
+                <!-- INSTAGRAM -->
+
+                <article class="app-row">
+
+                    <div class="app-icon">
+
+                        <img
+                            src="../img/instagram.png"
+                            class="instagram-img"
+                            alt="Instagram">
+
+                    </div>
+
+                    <div class="app-info">
+
+                        <h3>Instagram</h3>
+
+                        <p>Ảnh &amp; Video</p>
+
+                    </div>
+
+                    <button
+                        class="open-button"
+                        data-action="Instagram">
+
+                        Mở
+
+                    </button>
+
+                </article>
+
+
+                <!-- LIÊN QUÂN MOBILE -->
+
+                <article class="app-row">
+
+                    <div class="app-icon">
+
+                        <img
+                            src="../img/lienquan.png"
+                            class="lienquan-img"
+                            alt="Garena Liên Quân Mobile">
+
+                    </div>
+
+                    <div class="app-info">
+
+                        <h3>Garena Liên Quân Mobile</h3>
+
+                        <p>Garena Liên Quân Mobile</p>
+
+                    </div>
+
+                    <button
+                        class="open-button"
+                        data-action="Liên Quân Mobile">
+
+                        Mở
+
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- KHÁM PHÁ -->
+<section class="discover-section">
+
+    <div class="section-heading">
+
+        <h2>Khám Phá</h2>
+
+        <img
+            src="../img/arrow-right.png"
+            class="heading-arrow"
+            alt="">
+
+    </div>
+
+
+    <div class="discover-grid">
+
+
+        <!-- TOP ỨNG DỤNG -->
+
+        <button
+            class="discover-card"
+            data-action="Top Ứng Dụng Được Tải Về">
+
+            <img
+                src="../img/top-apps.png"
+                class="top-apps-img"
+                alt="Top Ứng Dụng Được Tải Về">
+
+        </button>
+
+
+        <!-- TOP TRÒ CHƠI -->
+
+        <button
+            class="discover-card"
+            data-action="Top Trò Chơi Được Tải Về">
+
+            <img
+                src="../img/top-games.png"
+                class="top-games-img"
+                alt="Top Trò Chơi Được Tải Về">
+
+        </button>
+
+
+        <!-- ỨNG DỤNG BÁN CHẠY -->
+
+        <button
+            class="discover-card"
+            data-action="Ứng Dụng Bán Chạy Nhất">
+
+            <img
+                src="../img/best-apps.png"
+                class="best-apps-img"
+                alt="Ứng Dụng Bán Chạy Nhất">
+
+        </button>
+
+
+        <!-- TRÒ CHƠI BÁN CHẠY -->
+
+        <button
+            class="discover-card"
+            data-action="Trò Chơi Bán Chạy Nhất">
+
+            <img
+                src="../img/best-games.png"
+                class="best-games-img"
+                alt="Trò Chơi Bán Chạy Nhất">
+
+        </button>
+
+
+        <!-- MẠNG XÃ HỘI -->
+
+        <button
+            class="discover-card"
+            data-action="Mạng Xã Hội">
+
+            <img
+                src="../img/social.png"
+                class="social-img"
+                alt="Mạng Xã Hội">
+
+        </button>
+
+
+        <!-- HIỆU SUẤT -->
+
+        <button
+            class="discover-card"
+            data-action="Hiệu Suất">
+
+            <img
+                src="../img/productivity.png"
+                class="productivity-img"
+                alt="Hiệu Suất">
+
+        </button>
+
+
+        <!-- TIỆN ÍCH -->
+
+        <button
+            class="discover-card"
+            data-action="Tiện Ích">
+
+            <img
+                src="../img/utilities.png"
+                class="utilities-img"
+                alt="Tiện Ích">
+
+        </button>
+
+
+        <!-- ẢNH VÀ VIDEO -->
+
+        <button
+            class="discover-card"
+            data-action="Ảnh &amp; Video">
+
+            <img
+                src="../img/photo-video.png"
+                class="photo-video-img"
+                alt="Ảnh và Video">
+
+        </button>
+
+
+        <!-- LỐI SỐNG -->
+
+        <button
+            class="discover-card"
+            data-action="Lối Sống">
+
+            <img
+                src="../img/lifestyle.png"
+                class="lifestyle-img"
+                alt="Lối Sống">
+
+        </button>
+
+
+        <!-- TRÒ CHƠI HÀNH ĐỘNG -->
+
+        <button
+            class="discover-card"
+            data-action="Trò Chơi Hành Động">
+
+            <img
+                src="../img/action.png"
+                class="action-img"
+                alt="Trò Chơi Hành Động">
+
+        </button>
+
+
+        <!-- TRÒ CHƠI MÔ PHỎNG -->
+
+        <button
+            class="discover-card"
+            data-action="Trò Chơi Mô Phỏng">
+
+            <img
+                src="../img/simulation.png"
+                class="simulation-img"
+                alt="Trò Chơi Mô Phỏng">
+
+        </button>
+
+
+        <!-- TÀI CHÍNH -->
+
+        <button
+            class="discover-card"
+            data-action="Tài Chính">
+
+            <img
+                src="../img/finance.png"
+                class="finance-img"
+                alt="Tài Chính">
+
+        </button>
+
+
+        <!-- TRÒ CHƠI THỂ THAO -->
+
+        <button
+            class="discover-card"
+            data-action="Trò Chơi Thể Thao">
+
+            <img
+                src="../img/sport.png"
+                class="sport-img"
+                alt="Trò Chơi Thể Thao">
+
+        </button>
+
+
+        <!-- TRÒ CHƠI GIẢI ĐỐ -->
+
+        <button
+            class="discover-card"
+            data-action="Trò Chơi Giải Đố">
+
+            <img
+                src="../img/puzzle.png"
+                class="puzzle-img"
+                alt="Trò Chơi Giải Đố">
+
+        </button>
+
+
+        <!-- THAM KHẢO -->
+
+        <button
+            class="discover-card"
+            data-action="Tham Khảo">
+
+            <img
+                src="../img/reference.png"
+                class="reference-img"
+                alt="Tham Khảo">
+
+        </button>
+
+
+        <!-- TRÒ CHƠI CHIẾN THUẬT -->
+
+        <button
+            class="discover-card"
+            data-action="Trò Chơi Chiến Thuật">
+
+            <img
+                src="../img/strategy.png"
+                class="strategy-img"
+                alt="Trò Chơi Chiến Thuật">
+
+        </button>
+
+
+        <!-- TRÒ CHƠI PHỔ THÔNG -->
+
+        <button
+            class="discover-card"
+            data-action="Trò Chơi Phổ Thông">
+
+            <img
+                src="../img/casual.png"
+                class="casual-img"
+                alt="Trò Chơi Phổ Thông">
+
+        </button>
+
+
+        <!-- TIN TỨC -->
+
+        <button
+            class="discover-card"
+            data-action="Tin Tức">
+
+            <img
+                src="../img/news.png"
+                class="news-img"
+                alt="Tin Tức">
+
+        </button>
+
+
+        <!-- KINH DOANH -->
+
+        <button
+            class="discover-card"
+            data-action="Kinh Doanh">
+
+            <img
+                src="../img/business.png"
+                class="business-img"
+                alt="Kinh Doanh">
+
+        </button>
+
+
+        <!-- ỨNG DỤNG NHẠC -->
+
+        <button
+            class="discover-card"
+            data-action="Ứng Dụng Nhạc">
+
+            <img
+                src="../img/music.png"
+                class="music-img"
+                alt="Ứng Dụng Nhạc">
+
+        </button>
+
+
+    </div>
+
+</section>
+
+
+        <!-- DANH SÁCH GỢI Ý TÌM KIẾM -->
+
+        <section
+            class="search-suggestions"
+            id="searchSuggestions"
+            aria-label="Gợi ý tìm kiếm mẫu"
+            hidden>
+
+          
+
+            <div
+                class="suggestion-list"
+                id="suggestionList">
+            </div>
+
+        </section>
+
+        <!-- THANH TÌM KIẾM LIQUID GLASS -->
+
+        <nav class="search-navigation">
+
+
+            <!-- QUAY VỀ HÔM NAY -->
+
+            <button
+                type="button"
+                class="back-today"
+                id="backToday"
+                aria-label="Quay về Hôm nay">
+
+                <span class="back-icon">
+
+                    <img
+                        src="../img/today.png"
+                        class="back-img"
+                        alt="">
+
+                </span>
+
+            </button>
+
+
+            <!-- THANH TÌM KIẾM -->
+
+            <div class="search-glass">
+
+                <span class="search-icon">
+
+                    <img
+                        src="../img/search.png"
+                        class="search-img"
+                        alt="">
+
+                </span>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Trò chơi, ứng dụng, v.v."
+                    autocomplete="off"
+                    autocapitalize="sentences"
+                    spellcheck="false"
+                    enterkeyhint="search"
+                    aria-label="Tìm kiếm ứng dụng">
+
+                <button
+                    type="button"
+                    class="microphone-button"
+                    data-action="Tìm kiếm bằng giọng nói"
+                    aria-label="Tìm kiếm bằng giọng nói">
+
+                    <img
+                        src="../img/microphone.png"
+                        class="microphone-img"
+                        alt="">
+
+                </button>
+<!-- NÚT XÓA TỪ KHÓA -->
+
+<button
+    type="button"
+    class="clear-search"
+    id="clearSearch"
+    aria-label="Xóa từ khóa"
+    hidden>
+
+    <span class="clear-search-icon">
+
+        <img
+            src="../img/close.png"
+            class="clear-search-img"
+            alt="">
+
+    </span>
+
+</button>
+            </div>
+
+            <!-- NÚT ĐÓNG TÌM KIẾM -->
+
+            <button
+                type="button"
+                class="close-search"
+                id="closeSearch"
+                aria-label="Đóng tìm kiếm"
+                disabled>
+
+                <span class="close-icon">
+
+                    <img
+                        src="../img/close.png"
+                        class="close-img"
+                        alt="">
+
+                </span>
+
+            </button>
+
+        </nav>
+<!-- BÀN PHÍM KIỂM THỬ UI/UX -->
+
+<div
+    class="demo-keyboard"
+    id="demoKeyboard"
+    aria-label="Bàn phím mô phỏng"
+    hidden>
+
+</div>
+
+        <div
+            class="toast"
+            id="toast"
+            role="status"
+            aria-live="polite">
+        </div>
+
+    </main>
+
+    <script src="../js/search-data.js"></script>
+    <script src="../js/search.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,377 @@
+/* ========================================
+   THÔNG SỐ GIAO DIỆN
+======================================== */
+
+:root {
+    --phone-width: 440px;
+
+    --logo-size: 68px;
+
+    --title-size: 42px;
+
+    --logo-position: 42%;
+
+    --binance-color: #F0B90B;
+}
+
+
+/* ========================================
+   RESET
+======================================== */
+
+* {
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    width: 100%;
+
+    min-height: 100%;
+
+    background: #f2f2f2;
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Helvetica Neue",
+        Arial,
+        sans-serif;
+
+    -webkit-text-size-adjust: 100%;
+}
+
+
+/* ========================================
+   KHUNG MÀN HÌNH
+======================================== */
+
+.start-phone {
+    position: relative;
+
+    width: 100%;
+
+    max-width: var(--phone-width);
+
+    height: 100dvh;
+
+    margin: 0 auto;
+
+    background: #ffffff;
+
+    overflow: hidden;
+}
+
+
+/* ========================================
+   VỊ TRÍ LOGO KHỞI ĐỘNG
+======================================== */
+
+.splash-content {
+    position: absolute;
+
+    top: var(--logo-position);
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+}
+
+
+/* ========================================
+   KHUNG CHỨA LOGO
+======================================== */
+
+.splash-logo {
+    width: var(--logo-size);
+
+    height: var(--logo-size);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    overflow: visible;
+}
+
+
+/* ========================================
+   HÌNH ẢNH LOGO
+======================================== */
+
+.splash-logo-img {
+       width: 318%;
+    height: 307%;
+    margin-left: 31px;
+    max-width: none;
+    display: block;
+    object-fit: contain;
+    transform-origin: center;
+    transform: translate(0px, 0px) scale(1.00);
+}
+
+
+/* ========================================
+   CHỮ BINANCE
+======================================== */
+
+.splash-title {
+    font-size: var(--title-size);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: 1px;
+
+    color: var(--binance-color);
+
+    white-space: nowrap;
+
+    transform: translate(0px, 0px) scale(1.00);
+}
+
+
+/* ========================================
+   NHẬN DIỆN GIAO DIỆN DEMO
+======================================== */
+
+.splash-demo {
+    font-size: 11px;
+
+    color: #929292;
+
+    text-align: center;
+
+    margin-top: 5px;
+}
+
+.splash-back {
+    position: absolute;
+
+    bottom: calc(
+        24px + env(safe-area-inset-bottom, 0px)
+    );
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    font-size: 14px;
+
+    color: #777777;
+
+    text-decoration: none;
+}
+
+
+/* ========================================
+   RESPONSIVE IPHONE
+======================================== */
+
+@media screen and (max-width: 440px) {
+
+    html,
+    body {
+        background: #ffffff;
+    }
+
+    .start-phone {
+        max-width: none;
+    }
+
+}
+/* ========================================
+   THÔNG SỐ HIỆU ỨNG
+======================================== */
+
+:root {
+    --screen-duration: 0.40s;
+
+    --logo-duration: 0.35s;
+
+    --logo-delay: 0.15s;
+}
+
+
+/* ========================================
+   MÀN HÌNH XUẤT HIỆN
+======================================== */
+
+.start-phone {
+    animation:
+        demo-screen-enter
+        var(--screen-duration)
+        cubic-bezier(0.22, 1, 0.36, 1)
+        both;
+}
+
+@keyframes demo-screen-enter {
+
+    from {
+        opacity: 0;
+
+        transform: scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: scale(1);
+    }
+
+}
+
+
+/* ========================================
+   HIỆU ỨNG LOGO
+======================================== */
+
+.splash-content {
+    animation:
+        demo-logo-enter
+        var(--logo-duration)
+        ease-out
+        var(--logo-delay)
+        both;
+}
+
+@keyframes demo-logo-enter {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+/* ========================================
+   HỖ TRỢ GIẢM CHUYỂN ĐỘNG
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .start-phone,
+    .splash-content {
+        animation: none;
+    }
+
+}
+/* ========================================
+   HIỆU ỨNG THOÁT MÀN HÌNH KHỞI ĐỘNG
+======================================== */
+
+.start-phone.splash-exit {
+
+    animation: none;
+
+    background: #ffffff;
+
+}
+
+.splash-exit .splash-content {
+
+    animation:
+        splash-logo-exit
+        0.35s
+        cubic-bezier(0.25, 0.1, 0.25, 1)
+        both;
+
+}
+
+
+@keyframes splash-logo-exit {
+
+    from {
+
+        opacity: 1;
+
+        transform:
+            translate(-50%, -50%)
+            scale(1);
+
+    }
+
+    to {
+
+        opacity: 0;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.96);
+
+    }
+
+}
+
+
+/* ========================================
+   GIẢM CHUYỂN ĐỘNG
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .splash-exit .splash-content {
+
+        animation: none;
+
+    }
+
+}
+/* ========================================
+   IPHONE FULL SCREEN
+======================================== */
+
+html,
+body {
+    width: 100%;
+
+    height: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    overscroll-behavior: none;
+}
+
+.start-phone {
+    width: 100%;
+
+    max-width: 440px;
+
+    height: 100dvh;
+
+    margin: 0 auto;
+
+    overflow: hidden;
+
+    background: #ffffff;
+}
