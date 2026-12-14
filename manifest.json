@@ -1,0 +1,13 @@
+{
+    "id": "./",
+    "name": "Store Demo",
+    "short_name": "Store Demo",
+    "description": "Dự án minh họa UI/UX",
+    "lang": "vi",
+    "start_url": "./html/index.html",
+    "scope": "./",
+    "display": "browser",
+    "orientation": "portrait",
+    "background_color": "#ffffff",
+    "theme_color": "#ffffff"
+}
