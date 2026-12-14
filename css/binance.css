@@ -1,0 +1,705 @@
+  /* THÔNG SỐ GIAO DIỆN */
+:root {
+    --phone-width: 440px;
+    --side-padding: 20px;
+    --app-icon-size: 60px;
+    --preview-gap: 9px;
+    --nav-height: 50px;
+    --nav-bottom: max(20px, env(safe-area-inset-bottom));
+    --text-gray: #929292;
+    --accent: #0788e8;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    width: 100%;
+
+    min-height: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+    background: #f2f2f2;
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        'Helvetica Neue',
+        Arial,
+        sans-serif;
+
+    -webkit-text-size-adjust: 100%;
+}
+button, a {
+    font: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+    border: 0;
+}
+
+img {
+    display: block;
+    object-fit: contain;
+    max-width: none;
+}
+
+.results-phone {
+    position: relative;
+
+    width: 100%;
+
+    max-width: var(--phone-width);
+
+    min-height: 100dvh;
+
+    margin: 0 auto;
+
+    background: #ffffff;
+
+    padding-bottom: calc(
+        var(--nav-height) +
+        var(--nav-bottom) +
+        28px
+    );
+}
+.demo-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: calc(7px + env(safe-area-inset-top)) 12px 7px;
+    background: rgba(255, 255, 255, 0.96);
+    color: #5c5c60;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* DANH SÁCH KẾT QUẢ */
+.result-section {
+    padding: 15px var(--side-padding) 22px;
+}
+
+.sponsored-result {
+    background: #edf7fc;
+}
+
+.result-app, .event-app {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.result-logo, .event-logo {
+    width: var(--app-icon-size);
+    height: var(--app-icon-size);
+    flex: 0 0 var(--app-icon-size);
+    border-radius: 14px;
+    background: #eeeeef;
+    overflow: hidden;
+}
+
+.result-logo img, .event-logo img {
+   width: 115%;
+    height: 110%;
+    margin-left: -4px;
+    margin-top: -4px;
+    object-fit: cover;
+    transform-origin: center;
+}
+
+.binance-logo-img {
+    transform: translate(0px, 0px) scale(1);
+}
+
+.okx-logo-img {
+    transform: translate(0px, 0px) scale(1);
+}
+
+.exness-logo-img {
+    transform: translate(0px, 0px) scale(1);
+}
+
+.result-copy {
+    flex: 1;
+    min-width: 0;
+}
+
+.result-copy h2, .result-copy h3 {
+    color: #111111;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.25;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.result-copy p {
+    color: var(--text-gray);
+    font-size: 13px;
+    line-height: 1.35;
+    margin-top: 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.sample-ad {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: #83bbf0;
+    color: #ffffff;
+    font-size: 10px;
+}
+
+.app-open {
+    flex-shrink: 0;
+    min-width: 76px;
+    padding: 7px 8px;
+    border-radius: 99px;
+    background: #eeeeef;
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.sponsored-result .app-open {
+    background: #ffffff;
+}
+
+.app-open:active {
+    opacity: 0.6;
+}
+
+.result-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7px;
+    margin-top: 13px;
+    color: var(--text-gray);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.result-meta span {
+   display: flex;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+}
+
+.meta-img {
+    width: 13px;
+    height: 13px;
+    flex-shrink: 0;
+    filter: grayscale(1);
+    opacity: 0.65;
+}
+
+/* BA ẢNH GIỚI THIỆU */
+.preview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--preview-gap);
+    margin-top: 13px;
+}
+
+.preview-frame {
+    position: relative;
+    aspect-ratio: 120 / 260;
+    background: #20252a;
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+.preview-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(0px, 0px) scale(1);
+}
+
+.sample-note, .results-disclaimer {
+    color: #73737a;
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+/* THẺ SỰ KIỆN */
+.event-heading {
+    margin: 14px 0 9px;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.event-card {
+    border-radius: 20px;
+    background: #ffffff;
+    overflow: hidden;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.12);
+}
+
+.event-picture {
+    position: relative;
+    aspect-ratio: 1.6;
+    background: #25282d;
+    overflow: hidden;
+}
+
+.event-img {
+ width: 107%;
+    height: 107%;
+    margin-left: -12px;
+    margin-top: -8px;
+    object-fit: cover;
+    transform: translate(0px, 0px) scale(1);
+}
+
+.event-demo {
+    position: absolute;
+    top: 9px;
+    left: 9px;
+    border-radius: 5px;
+    padding: 4px 7px;
+    background: #ffffff;
+    color: #333333;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.event-app {
+    padding: 15px;
+}
+
+.event-logo {
+    --app-icon-size: 40px;
+    border-radius: 10px;
+}
+
+.event-app h3 {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.related-result {
+    padding-top: 16px;
+    padding-bottom: 25px;
+}
+
+.results-disclaimer {
+    padding: 0 var(--side-padding);
+}
+
+/* THANH TÌM KIẾM LIQUID GLASS */
+.result-navigation {
+    position: fixed;
+    bottom: var(--nav-bottom);
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 40px);
+    max-width: calc(var(--phone-width) - 40px);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 20;
+    isolation: isolate;
+}
+
+.result-navigation::before {
+    content: '';
+    position: absolute;
+    inset: -20px -20px calc(-1 * var(--nav-bottom));
+    background: linear-gradient(transparent, rgba(255,255,255,0.75));
+    z-index: -1;
+    pointer-events: none;
+}
+
+.nav-circle, .result-search-glass {
+    height: var(--nav-height);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.7);
+    -webkit-backdrop-filter: blur(15px) saturate(150%);
+    backdrop-filter: blur(15px) saturate(150%);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08), inset 0 1px 2px rgba(255,255,255,0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-circle {
+    width: var(--nav-height);
+    flex-shrink: 0;
+}
+
+.nav-circle img {
+    width: 25px;
+    height: 25px;
+    transform-origin: center;
+}
+
+.today-img {
+    transform: translate(0px, 0px) scale(1);
+}
+
+.close-img {
+    transform: translate(0px, 0px) scale(1);
+}
+
+.result-search-glass {
+    flex: 1;
+    min-width: 0;
+    padding: 0 14px;
+    gap: 8px;
+}
+
+.query-link {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.result-search-icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.search-img {
+    width: 100%;
+    height: 100%;
+    opacity: 0.55;
+    transform: translate(0px, 0px) scale(1);
+}
+
+.query-text {
+    font-size: 17px;
+    color: #111111;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.clear-link {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #929292;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.clear-img {
+    width: 9px;
+    height: 9px;
+    filter: brightness(0) invert(1);
+    transform: translate(0px, 0px) scale(1);
+}
+
+.result-toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(var(--nav-bottom) + var(--nav-height) + 14px);
+    transform: translateX(-50%);
+    width: min(86%, 370px);
+    padding: 12px;
+    border-radius: 14px;
+    background: #242428;
+    color: #ffffff;
+    font-size: 13px;
+    text-align: center;
+    z-index: 30;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.preview-frame.asset-missing::after, .event-picture.asset-missing::after {
+    content: 'Ảnh minh họa';
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #ffffff;
+    font-size: 12px;
+    pointer-events: none;
+}
+
+@media (max-width: 380px) {
+    :root {
+        --side-padding: 16px;
+        --app-icon-size: 54px;
+    }
+    .result-copy h2, .result-copy h3 {
+        font-size: 14px;
+    }
+    .result-meta {
+        font-size: 10px;
+    }
+}
+ /* ========================================
+   RESPONSIVE - IPHONE
+======================================== */
+
+@media screen and (max-width: 440px) {
+
+    html,
+    body {
+        width: 100%;
+
+        background: #ffffff;
+    }
+
+    .results-phone {
+        width: 100%;
+
+        max-width: none;
+
+        margin: 0;
+    }
+
+    .result-navigation {
+        width: calc(100% - 40px);
+
+        max-width: none;
+    }
+
+}
+/* ========================================
+   KHUNG THÔNG TIN CHUNG
+======================================== */
+
+.result-meta {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 7px;
+
+    margin-top: 13px;
+
+    color: #929292;
+}
+
+
+/* ========================================
+   ĐÁNH GIÁ
+======================================== */
+
+.meta-rating {
+    display: flex;
+
+    align-items: center;
+
+    flex-shrink: 0;
+
+    gap: 4px;
+}
+
+.rating-icon {
+    width: 53px;
+    height: 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.rating-img {
+     width: 120%;
+    height: 116%;
+
+    max-width: none;
+
+    display: block;
+
+    object-fit: contain;
+
+    transform-origin: center;
+
+    transform: translate(0px, 0px) scale(1.00);
+}
+
+.rating-text {
+        font-size: 13px;
+    font-weight: 600;
+    color: #929292;
+    white-space: nowrap;
+    transform: translate(0px, 0px);
+}
+
+
+/* ========================================
+   NHÀ PHÁT TRIỂN
+======================================== */
+
+.meta-developer {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 0;
+
+    gap: 5px;
+}
+
+.developer-icon {
+        width: 27px;
+    height: 21px;
+    margin-top: -2px;
+    margin-left: 5px;
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.developer-img {
+    width: 100%;
+    height: 100%;
+
+    max-width: none;
+
+    display: block;
+
+    object-fit: contain;
+
+    transform-origin: center;
+
+    transform: translate(0px, 0px) scale(1.00);
+}
+
+.developer-text {
+       min-width: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #929292;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-left: -5px;
+    transform: translate(0px, 0px);
+}
+
+
+/* ========================================
+   TÀI CHÍNH
+======================================== */
+
+.meta-finance {
+    display: flex;
+
+    align-items: center;
+
+    flex-shrink: 0;
+
+    gap: 5px;
+}
+
+.finance-icon {
+    width: 25px;
+    height: 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.finance-img {
+    width: 100%;
+    height: 100%;
+
+    max-width: none;
+
+    display: block;
+
+    object-fit: contain;
+
+    transform-origin: center;
+
+    transform: translate(0px, 0px) scale(1.00);
+}
+
+.finance-text {
+        font-size: 13px;
+    font-weight: 600;
+    color: #929292;
+
+    white-space: nowrap;
+
+    transform: translate(0px, 0px);
+}
+a.app-open {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+/* ========================================
+   HIỆU ỨNG CHUYỂN TRANG
+======================================== */
+
+.results-phone {
+    transition:
+        opacity 0.20s ease,
+        transform 0.20s ease;
+}
+
+.results-phone.page-leaving {
+    opacity: 0;
+
+    transform: scale(0.98);
+
+    pointer-events: none;
+}
+
+a.app-open {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-decoration: none;
+
+    -webkit-tap-highlight-color: transparent;
+}
