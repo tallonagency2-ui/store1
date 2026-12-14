@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <meta
+        name="apple-mobile-web-app-capable"
+        content="yes">
+
+    <meta
+        name="apple-mobile-web-app-title"
+        content="Store Demo">
+
+    <meta
+        name="apple-mobile-web-app-status-bar-style"
+        content="default">
+
+    <meta
+        name="theme-color"
+        content="#ffffff">
+
+    <meta
+        property="og:title"
+        content="Store Demo - Bài tập UI/UX">
+
+    <meta
+        property="og:description"
+        content="Giao diện mô phỏng cửa hàng ứng dụng">
+
+    <meta
+        property="og:image"
+        content="../img/demo-logo.png">
+
+    <link
+        rel="apple-touch-icon"
+        sizes="180x180"
+        href="../img/demo-logo.png">
+
+    <link
+        rel="icon"
+        href="../img/demo-logo.png">
+
+    <link
+        rel="manifest"
+        href="../manifest.json">
+
+    <link
+        rel="stylesheet"
+        href="../css/index.css">
+
+    <title>Store Demo - Hôm nay</title>
+
+</head>
+
+<body>
+
+    <main class="phone">
+
+        <!-- NHẬN DIỆN BÀI TẬP -->
+
+        <!-- <div class="demo-label">
+            STORE DEMO · Bài tập UI/UX
+        </div> -->
+
+
+        <!-- TIÊU ĐỀ -->
+
+        <header class="header">
+
+            <h1>Hôm nay</h1>
+
+            <button
+                class="profile-button"
+                type="button"
+                data-action="Tài khoản"
+                aria-label="Tài khoản">
+
+                <span class="avatar-icon">
+
+                    <img
+                        src="../img/avatar.jpeg"
+                        class="avatar-img"
+                        alt="Ảnh đại diện">
+
+                </span>
+
+            </button>
+
+        </header>
+
+
+        <!-- NỘI DUNG CHÍNH -->
+
+        <div class="content">
+
+
+            <!-- BANNER DU LỊCH -->
+
+            <section class="travel-section">
+
+                <button
+                    class="travel-card"
+                    type="button"
+                    data-action="Hành Trang Du Lịch Cùng AI">
+
+                    <img
+                        src="../img/banner-travel.png"
+                        class="travel-img"
+                        alt="Hành Trang Du Lịch Cùng AI">
+
+                </button>
+
+            </section>
+
+
+            <!-- TOP ỨNG DỤNG TRONG TUẦN -->
+
+            <section class="weekly-card">
+
+                <div class="weekly-header">
+
+                    <span class="weekly-category">
+                        ĐƯỢC YÊU THÍCH
+                    </span>
+
+                    <h2>
+                        Top Ứng Dụng Trong Tuần
+                    </h2>
+
+                </div>
+
+
+                <div class="app-list">
+
+
+                    <!-- TIKTOK -->
+
+                    <article class="app-row">
+
+                        <div class="app-icon">
+
+                            <img
+                                src="../img/tiktok.png"
+                                class="tiktok-img"
+                                alt="TikTok">
+
+                        </div>
+
+                        <div class="app-info">
+
+                            <h3>TikTok</h3>
+
+                            <p>
+                                Kết nối tài năng và sáng tạo
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="open-button"
+                            data-action="TikTok">
+
+                            Mở
+
+                        </button>
+
+                    </article>
+
+
+                    <!-- CHATGPT -->
+
+                    <article class="app-row">
+
+                        <div class="app-icon">
+
+                            <img
+                                src="../img/chatgpt.png"
+                                class="chatgpt-img"
+                                alt="ChatGPT">
+
+                        </div>
+
+                        <div class="app-info">
+
+                            <h3>ChatGPT</h3>
+
+                            <p>
+                                Trợ lý AI hằng ngày của bạn
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="open-button"
+                            data-action="ChatGPT">
+
+                            Mở
+
+                        </button>
+
+                    </article>
+
+
+                    <!-- GOOGLE GEMINI -->
+
+                    <article class="app-row">
+
+                        <div class="app-icon">
+
+                            <img
+                                src="../img/gemini.png"
+                                class="gemini-img"
+                                alt="Google Gemini">
+
+                        </div>
+
+                        <div class="app-info">
+
+                            <h3>Google Gemini</h3>
+
+                            <p>
+                                Trợ lý AI của Google
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="open-button"
+                            data-action="Google Gemini">
+
+                            Mở
+
+                        </button>
+
+                    </article>
+
+
+                    <!-- CAPCUT -->
+
+                    <article class="app-row">
+
+                        <div class="app-icon">
+
+                            <img
+                                src="../img/capcut.png"
+                                class="capcut-img"
+                                alt="CapCut">
+
+                        </div>
+
+                        <div class="app-info">
+
+                            <h3>
+                                CapCut - Chỉnh sửa video
+                            </h3>
+
+                            <p>
+                                Ghép nhạc vào video
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="open-button"
+                            data-action="CapCut">
+
+                            Mở
+
+                        </button>
+
+                    </article>
+
+
+                    <!-- CAMSCANNER -->
+
+                    <article class="app-row">
+
+                        <div class="app-icon">
+
+                            <img
+                                src="../img/camscanner.png"
+                                class="camscanner-img"
+                                alt="CamScanner">
+
+                        </div>
+
+                        <div class="app-info">
+
+                            <h3>
+                                CamScanner - PDF Scanner
+                            </h3>
+
+                            <p>
+                                Dễ dàng scan tài liệu sang PDF
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="download-button"
+                            data-action="CamScanner"
+                            aria-label="Mô phỏng tải CamScanner">
+
+                            <span class="download-icon">
+
+                                <img
+                                    src="../img/download.png"
+                                    class="download-img"
+                                    alt="">
+
+                            </span>
+
+                        </button>
+
+                    </article>
+
+
+                    <!-- ZALO -->
+
+                    <article class="app-row">
+
+                        <div class="app-icon">
+
+                            <img
+                                src="../img/zalo.png"
+                                class="zalo-img"
+                                alt="Zalo">
+
+                        </div>
+
+                        <div class="app-info">
+
+                            <h3>Zalo</h3>
+
+                            <p>
+                                Nhanh. Ổn định. Riêng tư.
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="open-button"
+                            data-action="Zalo">
+
+                            Mở
+
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- TUYỂN TẬP MÙA LỄ -->
+
+            <section class="holiday-section">
+
+                <h2>
+                    Tuyển Tập Trọn Vẹn Cho Mùa Lễ
+                </h2>
+
+                <p>
+                    Hòa mình vào niềm vui lễ hội với
+                    các tựa game và ứng dụng này.
+                </p>
+
+                <button
+                    class="holiday-card"
+                    data-action="Tuyển tập mùa lễ">
+
+                    <img
+                        src="../img/banner-holiday.png"
+                        class="holiday-img"
+                        alt="Tuyển tập trọn vẹn cho mùa lễ">
+
+                </button>
+
+            </section>
+
+        </div>
+
+
+        <!-- THANH ĐIỀU HƯỚNG LIQUID GLASS -->
+
+        <nav
+            class="bottom-navigation"
+            aria-label="Điều hướng chính">
+
+
+            <!-- THANH MENU CHÍNH -->
+
+            <div class="navigation-glass">
+
+
+                <!-- HÔM NAY -->
+
+                <button
+                    class="nav-item active"
+                    aria-current="page"
+                    data-tab="today">
+
+                    <span class="nav-icon">
+
+                        <img
+                            src="../img/today-active.png"
+                            class="today-img"
+                            alt="">
+
+                    </span>
+
+                    <span class="nav-text">
+                        Hôm nay
+                    </span>
+
+                </button>
+
+
+                <!-- TRÒ CHƠI -->
+
+                <button
+                    class="nav-item"
+                    data-tab="games">
+
+                    <span class="nav-icon">
+
+                        <img
+                            src="../img/games.png"
+                            class="games-img"
+                            alt="">
+
+                    </span>
+
+                    <span class="nav-text">
+                        Trò chơi
+                    </span>
+
+                </button>
+
+
+                <!-- ỨNG DỤNG -->
+
+                <button
+                    class="nav-item"
+                    data-tab="apps">
+
+                    <span class="nav-icon">
+
+                        <img
+                            src="../img/apps.png"
+                            class="apps-img"
+                            alt="">
+
+                    </span>
+
+                    <span class="nav-text">
+                        Ứng dụng
+                    </span>
+
+                </button>
+
+
+                <!-- ARCADE -->
+
+                <button
+                    class="nav-item"
+                    data-tab="arcade">
+
+                    <span class="nav-icon">
+
+                        <img
+                            src="../img/arcade.png"
+                            class="arcade-img"
+                            alt="">
+
+                    </span>
+
+                    <span class="nav-text">
+                        Arcade
+                    </span>
+
+                </button>
+
+            </div>
+
+
+            <!-- NÚT TÌM KIẾM -->
+<a
+    href="./search.html"
+    class="search-button"
+    id="openSearch"
+    aria-label="Tìm kiếm">
+
+    <span class="search-icon">
+
+        <img
+            src="../img/search.png"
+            class="search-img"
+            alt="">
+
+    </span>
+
+</a>
+</button>
+
+        </nav>
+
+
+        <!-- THÔNG BÁO DEMO -->
+
+        <div
+            class="toast"
+            id="toast"
+            role="status"
+            aria-live="polite">
+        </div>
+
+    </main>
+
+    <script src="../js/index.js"></script>
+
+</body>
+
+</html>
